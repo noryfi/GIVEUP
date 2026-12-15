@@ -1,9 +1,9 @@
-# 📦 Streamlit App Starter Kit 
+#my projeck 2
 ```
-⬆️ (Replace above with your app's name)
+Mood tracker
 ```
 
-Description of the app ...
+web yang menghitung seberapa stress dirimu dan memberikan solusi tanpa membuat user melakukan self-diagnosis
 
 ## Demo App
 
