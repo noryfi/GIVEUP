@@ -20,5 +20,5 @@ elif any(k in Hobi for k in ["Lari", "berlari", "bulu tangkis", "sepeda", "berse
   st.write("waw, atletis ya, bagus-bagus 📝")
 
 else:
-  st.write("Hmmm...., Aku baru tau hobi ini. Menarik-Menarik")
+    st.write("Hmmm...., Aku baru tau hobi ini. Menarik-Menarik")
 
