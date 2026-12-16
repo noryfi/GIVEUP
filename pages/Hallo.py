@@ -16,7 +16,7 @@ Hobi = Hobi.lower()
 if any(k in Hobi for k in ["koding", "coding", "programmer"]):
   st.write("programmer? Keren juga 📝")
 
-elif any(k in Hobi for k in ["Lari", "berlari", "bulu tangkis", "sepeda", "bersepeda", "sepak bola"]):
+elif any(k in Hobi for k in ["Lari", "berlari", "bulu tangkis", "sepeda", "bersepeda", "sepak bola", "berenang", "basket"]):
   st.write("waw, atletis ya, bagus-bagus 📝")
 
 else:
