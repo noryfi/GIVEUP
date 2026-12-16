@@ -7,6 +7,7 @@ st.info("ini projeck ke 2, karena projeck pertama membutuhkan waktu lebih lama. 
 if st.button("MULAI"):
     st.switch_page("pages/Hallo.py")
   
+
 sembunyi = st.Page("streamlit_app.py", visibility="hidden")
 
 pg = st.navigation([sembunyi])
