@@ -12,11 +12,12 @@ Hobi = st.text_input("Apa hobimu?")
 
 Hobi = Hobi.lower()
 
-if "koding", "coding", "programmer" in Hobi:
+if any(k in Hobi for k in ["koding", "coding", "programmer"]):
   st.write("programmer? Keren juga 📝")
 
-elif "Lari", "berlari", "bulu tangkis", "sepeda", "bersepeda", "sepak bola" in Hobi:
+elif any(k in Hobi for k in ["Lari", "berlari", "bulu tangkis", "sepeda", "bersepeda", "sepak bola"]):
   st.write("waw, atletis ya, bagus-bagus 📝")
 
 else:
   st.write("Hmmm...., Aku baru tau hobi ini. Menarik-Menarik")
+
