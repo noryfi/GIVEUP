@@ -6,4 +6,3 @@ st.info("ini projeck ke 2, karena projeck pertama membutuhkan waktu lebih lama. 
 if st.button("MULAI"):
   st.switch_page("pages\Hallo.py")
   
-st.Teks_input("Siapa Namamu?")
