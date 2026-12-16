@@ -3,9 +3,10 @@ import streamlit as st
 st.title("Sebelum itu, Kita kenalan dulu🤝")
 
 nama = st.text_input("Siapa namamu?")
-minuman = st.selectbox("Minuman favoritmu apa?", ["Teh", "kopi", "yang lain..."])
+minuman = ["Teh", "kopi", "yang lain..."]
+pilihan = st.selectbox("Minuman favoritmu apa?", options = minuman)
 
-if minuman == "yang lain...":
+if pilihan == "yang lain...":
   minuman_lain = st.text_input("Apa minuman favoritmu?")
 
 Hobi = st.text_input("Apa hobimu?")
