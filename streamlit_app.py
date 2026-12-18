@@ -11,4 +11,4 @@ if st.button("MULAI"):
 sembunyi = st.Page("streamlit_app.py", visibility="hidden")
 
 pg = st.navigation([sembunyi])
-pg.run
+
