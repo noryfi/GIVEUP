@@ -12,6 +12,6 @@ def Luk():
 awal = st.Page(Luk, title="beranda", default=True)
 inti = st.Page("pages/Hallo.py", title="Hallo")
 
-st.navigation([awal, inti])
+pg = st.navigation([awal, inti])
 
 pg.run()
