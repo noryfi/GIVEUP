@@ -34,4 +34,4 @@ def UI():
 firs = st.page("pages/isi.py", title="Welcome")
 pg = st.navigation([firs])
 
-ps.run()
+pg.run()
