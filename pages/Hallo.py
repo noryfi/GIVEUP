@@ -25,6 +25,7 @@ import streamlit as st
 
   if st.button("Lanjut"):
     if nama and minuman and pilihan:
+      st.session_state["nama"] = nama
       st.switch_page("")
 
     else:
