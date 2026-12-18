@@ -22,3 +22,10 @@ elif any(k in Hobi for k in ["Lari", "berlari", "bulu tangkis", "sepeda", "berse
 else:
     st.write("Hmmm...., Aku baru tau hobi ini. Menarik-Menarik")
 
+
+if st.button("Lanjut"):
+  if nama and minuman and pilihan:
+    st.switch_page("")
+
+  else:
+    st.warning("Isi semua dulu! Baru ganti")
