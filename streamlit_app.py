@@ -1,8 +1,9 @@
 import streamlit as st
 
-def Luk():
+ pg = st.navigation([halo])
 
-    halo = st.Page("pages/Hallo.py", title="Hallo")
+
+def Luk():
     pg = st.navigation([halo])
 
     st.sidebar.title("EmotionalTrack")
