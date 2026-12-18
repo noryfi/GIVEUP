@@ -1,6 +1,5 @@
 import streamlit as st
 
-def UI():
   st.title("Sebelum itu, Kita kenalan dulu🤝")
 
   nama = st.text_input("Siapa namamu?")
