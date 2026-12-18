@@ -1,6 +1,6 @@
 import streamlit as st
 
-halo = st.page("pages/Hallo.py", title="Hallo")
+halo = st.Page("pages/Hallo.py", title="Hallo")
 pg = st.navigation([halo])
 
 st.sidebar.title("EmotionalTrack")
