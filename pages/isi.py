@@ -1,3 +1,4 @@
 import streamlit as st
 
-st.title("Hallo", nama)
+nama = st.session_state["nama']
+st.title("Hallo, {nama}! 👋")
