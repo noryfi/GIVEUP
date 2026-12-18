@@ -26,7 +26,7 @@ else:
 if st.button("Lanjut"):
   if nama and minuman and pilihan:
      st.session_state["nama"] = nama
-    st.switch_page("pages/isi.py")
+     st.switch_page("pages/isi.py")
 
   else:
       st.warning("Isi semua dulu! Baru ganti")
