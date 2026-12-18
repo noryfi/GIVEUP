@@ -4,7 +4,6 @@ pg = st.navigation([halo])
 
 
 def Luk():
-    pg = st.navigation([halo])
 
     st.sidebar.title("EmotionalTrack")
 
