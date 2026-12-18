@@ -1,5 +1,7 @@
 import streamlit as st
 
+halo = st.page("pages/Hallo.py", title="Hallo")
+
 st.sidebar.title("EmotionalTrack")
 
 st.title("Selamat datang di MoodTracker!, Kenali emosimu dengan baik")
