@@ -1,8 +1,5 @@
 import streamlit as st
 
-pg = st.navigation([halo])
-
-
 def Luk():
 
     st.sidebar.title("EmotionalTrack")
