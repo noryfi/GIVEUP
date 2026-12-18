@@ -1,6 +1,6 @@
 import streamlit as st
 
- pg = st.navigation([halo])
+pg = st.navigation([halo])
 
 
 def Luk():
