@@ -12,7 +12,7 @@ def Luk():
     if st.button("MULAI"):
         st.switch_page("pages/Hallo.py")
 
-awal = st.Page(luk, title="beranda", default=True)
+awal = st.Page(Luk, title="beranda", default=True)
 inti = st.Page("pages/Hallo.py", title="Hallo")
 
 st.navigation([awal, inti])
