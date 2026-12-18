@@ -9,9 +9,9 @@ pilihan = st.selectbox("Minuman favoritmu apa?", options = minuman)
 if pilihan == "yang lain...":
   minuman_lain = st.text_input("Apa minuman favoritmu?")
 
-  Hobi = st.text_input("Apa hobimu?")
+Hobi = st.text_input("Apa hobimu?")
 
-  Hobi = Hobi.lower()
+Hobi = Hobi.lower()
 
 if any(k in Hobi for k in ["koding", "coding", "programmer"]):
   st.write("programmer? Keren juga 📝")
