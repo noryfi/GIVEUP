@@ -32,4 +32,6 @@ def UI():
       st.warning("Isi semua dulu! Baru ganti")
 
 firs = st.page("pages/isi.py", title="Welcome")
-pg = st.navigation([welcome])
+pg = st.navigation([firs])
+
+ps.run()
