@@ -40,4 +40,5 @@ data = [
                   Sampai sekarang aku masih menaruh makanan di depan pagar. Bukan karena aku yakin dia akan kembali. Aku hanya belum siap berhenti menunggu. Rumah ini masih terasa seperti rumah, tapi setiap malam ada bagian kecil yang kosong. Aku tidak pernah tahu bahwa kehilangan seekor kucing bisa terasa seperti kehilangan seseorang.""",
        
        "emosi" : "sedih"
+    }
 ]
