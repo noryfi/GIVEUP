@@ -14,6 +14,8 @@ with tab1:
         nama = st.session_state["nama"]
         st.title(f"Halo, {nama}!")
 
+    
+
 with tab2:
     vectorizer = TfidfVectorizer()
     X = vectorizer.fit_transform(cerita)
