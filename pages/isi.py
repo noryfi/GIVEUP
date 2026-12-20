@@ -8,7 +8,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 cerita = [item["cerita"] for item in data]
 emosi = [item["emosi"] for item in data]
 
-tab1, tab2, tab3 = st.tabs(["Tracker", "Curhat", "pre-projeck"])
+tab1, tab2, tab3 = st.tabs(["Tracker", "Curhat", "Psyfriend's AI"])
 with tab1:
     if "nama" in st.session_state:
         nama = st.session_state["nama"]
@@ -31,5 +31,8 @@ with tab2:
         prediksi = model.predict(hasil)
 
         st.write(prediksi[0])
+
+with tab3:
+    st.info("ini akan menjadi projeck pribadi saya atau mungkin algonova mengadakan kompetisi seperti ini, mungkin projeck ini yang saya akan kerjakan.
 
     
