@@ -16,7 +16,4 @@ firs = st.Page("pages/isi.py", title="Welcome")
 
 pg = st.navigation([awal, inti, firs], position= "hidden")
 
-with st.sidebar:
-    st.page_link(firs, label="Welcome")
-
 pg.run()
