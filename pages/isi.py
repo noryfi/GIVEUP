@@ -13,6 +13,11 @@ col1, col2 = st.columns([2, 1])
 
 tab1, tab2, tab3 = st.tabs(["Tracker", "Curhat", "Psyfriend's AI"])
 with tab1:
+    with col1:
+        st.image("https://st2.depositphotos.com/1001599/11885/v/450/depositphotos_118859158-stock-illustration-sun-with-cloud-sketch-icon.jpg")
+    with col2:
+        st.image("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqYC2_Xmrra7zn_PZpHISia66HipmBF0__0qf3mIS_xQ&s=10")
+    
     if "nama" in st.session_state:
         nama = st.session_state["nama"]
         st.title(f"Halo, {nama}!")
