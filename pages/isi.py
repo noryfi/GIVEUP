@@ -4,7 +4,7 @@ from streamlit_app import firs
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.feature_extraction.text import TfidfVectorizer
 
-
+st.sidebar.title("EmotionalTrack")
 
 cerita = [item["cerita"] for item in data]
 emosi = [item["emosi"] for item in data]
