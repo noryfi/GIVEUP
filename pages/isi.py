@@ -1,5 +1,6 @@
 import streamlit as st
 from dataset import data
+from streamlit_app import firs
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.feature_extraction.text import TfidfVectorizer
 
