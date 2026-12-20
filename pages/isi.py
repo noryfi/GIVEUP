@@ -34,9 +34,9 @@ with tab2:
             hasil = vectorizer.transform([cerita_user])
             prediksi = model.predict(hasil)
         
-            st.write(prediksi[0])
             if "sedih" in prediksi:
                 st.image("bahan.png")
+                st.write("aku tahu ini berat buat kamu. Tetap semangat ya, kami yakin kamu pasti bisa")
        
 with tab3:
     st.info("ini akan menjadi projeck pribadi saya atau mungkin algonova mengadakan kompetisi seperti ini, mungkin projeck ini yang saya akan kerjakan.")
