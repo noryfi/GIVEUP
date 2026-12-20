@@ -32,7 +32,7 @@ data = [
                   Sejak hari itu aku jadi lebih hati-hati. Bukan karena aku takut salah bicara, tapi karena aku sadar, kata-kata yang aku anggap biasa bisa jadi hal paling besar bagi seseorang yang sedang berjuang diam-diam.
                   Beberapa tahun kemudian, Raka lulus. Dia tidak menjadi murid terbaik, tapi dia lulus dengan nilai yang cukup. Dia datang ke ruang guru, membawa sebungkus kue yang dibungkus plastik, dan berkata, “Ini dari ibu saya. Dia titip terima kasih.” Aku menerimanya, dan dia tersenyum lagi, senyum yang sama seperti dulu.
                   Malam itu aku pulang dan membaca ulang suratnya. Kertasnya sudah menguning, lipatannya makin lemas. Tapi aku masih menyimpannya di laci yang sama. Aku tidak pernah membalas surat itu secara tertulis. Tapi setiap kali aku lelah mengajar, aku membuka laci itu, membaca dua tiga baris, lalu menutupnya lagi.
-                  Aku bahagia. Bukan karena aku merasa berjasa, tapi karena aku tahu, di antara semua hal yang tidak aku mengerti tentang menjadi guru, ternyata ada satu hal yang aku lakukan dengan benar: aku pernah membuat seorang anak percaya bahwa dia bisa. Dan dia membuktikannya. """
+                  Aku bahagia. Bukan karena aku merasa berjasa, tapi karena aku tahu, di antara semua hal yang tidak aku mengerti tentang menjadi guru, ternyata ada satu hal yang aku lakukan dengan benar: aku pernah membuat seorang anak percaya bahwa dia bisa. Dan dia membuktikannya. """,
 
         "emosi": "bahagia"
     },
