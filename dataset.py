@@ -23,6 +23,20 @@ data = [
         "emosi": "bahagia"
     },
     {
+       "cerita": """Aku jadi guru SD selama delapan tahun. Bukan karena aku sangat berbakat, tapi karena waktu kuliah aku sering membantu adik-adikku belajar, dan entah bagaimana aku merasa nyaman di dekat anak-anak. Aku mengajar di sekolah negeri kecil, di pinggir kota, tempat banyak murid datang dengan seragam yang sudah pudar dan sepatu yang kadang tidak cocok ukurannya.
+                  Ada satu murid bernama Raka. Dia duduk di bangku paling belakang, jarang mengangkat tangan, dan sering tertidur saat pelajaran. Nilainya biasa saja. Aku pernah memarahinya karena tidak mengerjakan PR, dan dia hanya menunduk tanpa membela diri. Aku pikir dia anak yang tidak peduli. Aku salah.
+                  Suatu hari, setelah jam pelajaran, aku menemukan sebuah amplop di laci mejaku. Tidak ada nama pengirim. Di dalamnya ada surat ditulis dengan huruf yang agak miring dan kertas yang terlipat tidak rapi. Isinya begini:
+                  “Bu Guru, maaf kalau tulisan saya jelek. Saya mau bilang terima kasih. Waktu Bu Guru bilang di kelas bahwa saya bisa lebih baik, saya tidak percaya. Tapi saya coba. Sekarang saya sudah bisa membaca lebih cepat. Ibu saya senang. Dia bilang saya sudah pintar. Saya tidak pernah dibilang pintar sebelumnya. Terima kasih, Bu.”
+                  Aku duduk lama sekali di meja itu. Aku mencoba mengingat kapan aku bilang begitu. Aku tidak ingat. Mungkin waktu aku menempelkan catatan kecil di bukunya. Mungkin waktu aku bilang, “Coba lagi, Raka, kamu pasti bisa.” Aku tidak tahu. Tapi rupanya kalimat kecil yang aku ucapkan tanpa berpikir panjang disimpan oleh seorang anak selama berbulan-bulan.
+                  Aku menemui Raka keesokan harinya. Aku tidak menyebut surat itu. Aku hanya bertanya, “Kamu sudah makan?” Dia mengangguk. Lalu aku bilang, “Kalau ada yang sulit, bilang ya.” Dia menatapku, tersenyum kecil, lalu lari ke kelas.
+                  Sejak hari itu aku jadi lebih hati-hati. Bukan karena aku takut salah bicara, tapi karena aku sadar, kata-kata yang aku anggap biasa bisa jadi hal paling besar bagi seseorang yang sedang berjuang diam-diam.
+                  Beberapa tahun kemudian, Raka lulus. Dia tidak menjadi murid terbaik, tapi dia lulus dengan nilai yang cukup. Dia datang ke ruang guru, membawa sebungkus kue yang dibungkus plastik, dan berkata, “Ini dari ibu saya. Dia titip terima kasih.” Aku menerimanya, dan dia tersenyum lagi, senyum yang sama seperti dulu.
+                  Malam itu aku pulang dan membaca ulang suratnya. Kertasnya sudah menguning, lipatannya makin lemas. Tapi aku masih menyimpannya di laci yang sama. Aku tidak pernah membalas surat itu secara tertulis. Tapi setiap kali aku lelah mengajar, aku membuka laci itu, membaca dua tiga baris, lalu menutupnya lagi.
+                  Aku bahagia. Bukan karena aku merasa berjasa, tapi karena aku tahu, di antara semua hal yang tidak aku mengerti tentang menjadi guru, ternyata ada satu hal yang aku lakukan dengan benar: aku pernah membuat seorang anak percaya bahwa dia bisa. Dan dia membuktikannya. """
+
+        "emosi": "bahagia"
+    },
+    {
         "cerita": """Aku dan Dimas bersahabat sejak SMP. Kami berangkat sekolah bersama, makan bakso di tempat yang sama, dan saling tahu rahasia yang tidak kami ceritakan kepada siapa pun. Aku pernah berpikir, kalau nanti kami tua, kami akan duduk di bangku panjang depan rumah dan mengeluh soal punggung.
                   Setelah kuliah, kami jarang bertemu. Dia sibuk kerja, aku sibuk dengan hidupku sendiri. Awalnya kami masih bertukar kabar. Lalu balasan pesannya makin lambat. Lalu tidak ada balasan sama sekali. Aku mengira dia hanya sibuk. Aku juga sibuk. Jadi aku tidak terlalu memikirkan.
                   Dua tahun kemudian aku mendengar kabar dari teman lain: Dimas sudah menikah, dan dia pindah ke luar kota. Aku tidak diundang. Aku tidak tahu apakah dia lupa, atau memang sengaja. Yang jelas, aku merasa ada pintu yang tertutup tanpa suara.
