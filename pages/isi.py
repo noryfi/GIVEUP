@@ -36,7 +36,7 @@ with tab2:
         
             st.write(prediksi[0])
             if "sedih" in prediksi:
-                st.image("")
+                st.image("bahan.png")
        
 with tab3:
     st.info("ini akan menjadi projeck pribadi saya atau mungkin algonova mengadakan kompetisi seperti ini, mungkin projeck ini yang saya akan kerjakan.")
