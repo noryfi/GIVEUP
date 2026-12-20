@@ -33,6 +33,6 @@ with tab2:
         st.write(prediksi[0])
 
 with tab3:
-    st.info("ini akan menjadi projeck pribadi saya atau mungkin algonova mengadakan kompetisi seperti ini, mungkin projeck ini yang saya akan kerjakan.
+    st.info("ini akan menjadi projeck pribadi saya atau mungkin algonova mengadakan kompetisi seperti ini, mungkin projeck ini yang saya akan kerjakan.")
 
     
