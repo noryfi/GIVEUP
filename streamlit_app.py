@@ -14,6 +14,9 @@ awal = st.Page(Luk, title="beranda", default=True)
 inti = st.Page("pages/Hallo.py", title="Hallo")
 firs = st.Page("pages/isi.py", title="Welcome")
 
-pg = st.navigation([awal, inti, firs])
+pg = st.navigation([awal, inti, firs], position= "hidden")
+
+with st.sidebar:
+    st.page_link(firs, label="Welcome")
 
 pg.run()
