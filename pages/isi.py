@@ -32,12 +32,6 @@ with tab2:
     if cerita_user:
         hasil = vectorizer.transform([cerita_user])
         prediksi = model.predict(hasil)
-
-        if "sedih" in prediksi:
-            with col1:
-                st.image("https://preview.redd.it/in-the-amazing-digital-circus-sideshow-2026-ragatha-wears-a-v0-bzuq50cwfb7i1.jpeg?width=640&crop=smart&auto=webp&s=8514034b26d6b9d62464b0abaf8ea9ca5882de84")
-            with col2:
-                st.write("tes")
         
         st.write(prediksi[0])
        
