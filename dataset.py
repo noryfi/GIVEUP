@@ -54,5 +54,15 @@ data = [
                   Sampai sekarang aku masih menaruh makanan di depan pagar. Bukan karena aku yakin dia akan kembali. Aku hanya belum siap berhenti menunggu. Rumah ini masih terasa seperti rumah, tapi setiap malam ada bagian kecil yang kosong. Aku tidak pernah tahu bahwa kehilangan seekor kucing bisa terasa seperti kehilangan seseorang.""",
        
        "emosi" : "sedih"
+    },
+    {
+       "cerita": """ Ayahku tidak banyak bicara. Dia tidak pernah bilang sayang, tapi setiap pagi dia meninggalkan uang di meja dan menulis catatan kecil: “Beli makan siang.” Kalau aku sakit, dia duduk di luar kamar tanpa masuk. Dia orang yang menjaga dari jauh.
+                  Waktu aku kuliah, dia sering bertanya, “Kapan lulus?” Aku selalu menjawab, “Sebentar lagi, Yah.” Dia mengangguk dan kembali membaca koran. Aku mengira dia tidak terlalu peduli. Ternyata dia hanya tidak pandai menunjukkan.
+                  Semester terakhir, ayah masuk rumah sakit. Aku bolak-balik kampus dan rumah sakit. Dia bilang, “Kamu fokus kuliah. Ayah tidak apa-apa.” Aku menurut. Aku menyelesaikan skripsi, dan aku berencana memberitahunya setelah sidang.
+                  Tapi ayah pergi tiga hari sebelum sidangku. Aku masih ingat malam terakhirnya. Dia memegang tanganku lemah dan berkata, “Nanti kalau sudah lulus, jangan lupa makan enak.” Itu kalimat terakhir yang aku dengar darinya.
+                  Hari sidang, aku lulus. Aku keluar ruangan dan melihat ponselku. Tidak ada pesan dari ayah. Aku duduk di tangga kampus dan menangis sampai tidak bisa bicara. Aku ingin meneleponnya. Aku ingin bilang, “Yah, aku lulus.” Tapi nomor itu sudah tidak bisa dihubungi.
+                  Sekarang setiap kali aku makan enak, aku ingat pesannya. Aku selalu memesan porsi yang cukup, karena dia dulu selalu khawatir aku tidak makan. Aku lulus, Yah. Tapi aku masih menyesal karena tidak sempat bilang, “Terima kasih sudah menunggu.”""",
+
+       "emosi": "sedih"
     }
 ]
