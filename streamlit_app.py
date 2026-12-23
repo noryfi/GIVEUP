@@ -2,7 +2,7 @@ import streamlit as st
 
 def Luk():
 
-    st.sidebar.title("SelfTional)
+    st.sidebar.title("SelfTional")
 
     st.title("Selamat datang di SelfTional!")
     st.header("Kenali Emosimu dengan baik")
