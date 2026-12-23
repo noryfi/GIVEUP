@@ -2,9 +2,9 @@ import streamlit as st
 
 def Luk():
 
-    st.sidebar.title("EmotionalTrack")
+    st.sidebar.title("SelfTional)
 
-    st.title("Selamat datang di MoodTracker!")
+    st.title("Selamat datang di SelfTional!")
     st.header("Kenali Emosimu dengan baik")
     st.info("ini projeck ke 2, karena projeck pertama membutuhkan waktu lebih lama. mungkin next kompetisi")
     if st.button("MULAI"):
