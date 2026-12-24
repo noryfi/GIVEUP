@@ -11,7 +11,7 @@ emosi = [item["emosi"] for item in data]
 
 col1, col2 = st.columns([2, 1])
 
-tab1, tab2, tab3 = st.tabs(["Tracker", "Curhat", "Psyfriend's AI"])
+tab1, tab2, tab3 = st.tabs(["Tracker", "Analisis", "Psyfriend's AI"])
 with tab1:
     
     if "nama" in st.session_state:
@@ -26,7 +26,7 @@ with tab2:
     model = MultinomialNB()
     model.fit(X, emosi)
     
-    st.title("Ada masalah? Cerita aja disini")
+    st.title("Apa Yang kamu rasakan? coba ceritakan di sini!")
     with st.container():
         cerita_user = st.chat_input("ceritakan apapun")
     
