@@ -50,7 +50,72 @@ data = [
        "cerita": "Akhir-akhir ini aku merasa kehilangan seseorang yang biasanya selalu menemaniku. Sekarang semuanya terasa berbeda. Aku sering mengingat percakapan kami dan merasa rindu dengan masa-masa itu. Aku ingin bercerita kepadanya, tetapi keadaan sudah tidak sama seperti dahulu.",
 
        "emosi": "sedih"
-    },  
+    },
+    {
+       "cerita": "Aku merasa bahagia pagi ini karena bisa sarapan bersama ibu tanpa tergesa. Aku mendengar ceritanya sampai habis, dan kesibukan tidak lagi mengatur napasku.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku bahagia setelah menolak pekerjaan tambahan yang menguras tenaga. Malamnya aku tidur nyenyak, dan bangun dengan kepala yang lebih jernih.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku bahagia saat mengajar anak tetangga membaca. Kemajuan kecilnya membuat hariku terasa bermakna, bukan cuma sibuk.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku bahagia karena menabung kecil untuk dana darurat. Rasa aman itu lebih mahal daripada belanja impulsif yang hanya menyenangkan sebentar.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku bahagia setelah meminta maaf dengan tulus kepada sahabatku. Hubungan kami pulih, dan aku merasa lega karena tidak lagi menyimpan ego.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku bahagia berjalan di taman tanpa ponsel. Aku mendengar burung, merasakan kaki di tanah, dan sadar bahwa hadir itu cukup.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku bahagia menyelesaikan laporan tepat waktu dengan kualitas baik. Aku merasa mampu dan tenang, bukan cemas karena menunda.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku bahagia memasak untuk keluarga. Meja sederhana itu penuh tawa, dan aku merasa dekat dengan orang-orang yang kucintai.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku bahagia menulis jurnal syukur. Tiga hal kecil yang kucatat membuatku melihat hidup lebih penuh dan tidak selalu kurang.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku bahagia memberi waktu untuk diriku sendiri. Batas yang sehat membuatku lebih hadir, lebih sabar, dan lebih jujur pada kebutuhan sendiri.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku menutup laptop, menyalakan lampu kecil, dan menuang teh hangat. Di luar hujan, di dalam aku tidak lagi mengejar apa pun.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku menyimpan ponsel di laci, lalu duduk bersama adikku menggambar. Ia tertawa keras saat kucingku mencuri krayon.",
+
+       "emosi": "bahaga"
+    },
+    {
+       "cerita": "Aku bangun sebelum alarm, membuka jendela, dan menghirup udara pagi. Hari terasa cukup.",
+
+       "emosi": "bahagia"
+    }, # 4
     {
         "cerita": """Aku dan Dimas bersahabat sejak SMP. Kami berangkat sekolah bersama, makan bakso di tempat yang sama, dan saling tahu rahasia yang tidak kami ceritakan kepada siapa pun. Aku pernah berpikir, kalau nanti kami tua, kami akan duduk di bangku panjang depan rumah dan mengeluh soal punggung.
                   Setelah kuliah, kami jarang bertemu. Dia sibuk kerja, aku sibuk dengan hidupku sendiri. Awalnya kami masih bertukar kabar. Lalu balasan pesannya makin lambat. Lalu tidak ada balasan sama sekali. Aku mengira dia hanya sibuk. Aku juga sibuk. Jadi aku tidak terlalu memikirkan.
