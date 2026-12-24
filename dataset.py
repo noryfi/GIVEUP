@@ -37,17 +37,17 @@ data = [
         "emosi": "bahagia"
     },
     {
-       "cerita": "Hari ini rasanya menyenangkan. Aku tidak tahu kenapa, tetapi semuanya terasa lebih ringan dari biasanya. Bahkan hal-hal kecil yang biasanya tidak kuperhatikan terasa cukup menarik. Aku berharap suasana seperti ini bisa bertahan sedikit lebih lama "
+       "cerita": "Hari ini rasanya menyenangkan. Aku tidak tahu kenapa, tetapi semuanya terasa lebih ringan dari biasanya. Bahkan hal-hal kecil yang biasanya tidak kuperhatikan terasa cukup menarik. Aku berharap suasana seperti ini bisa bertahan sedikit lebih lama ",
 
        "emosi": "bahagia"
     },
     {
-       "cerita": "Hari ini menjadi hari yang sangat menyenangkan bagiku. Aku berhasil mendapatkan nilai bagus setelah belajar cukup lama. Orang tuaku juga memberikan apresiasi atas usahaku. Rasanya semua kerja kerasku akhirnya terbayarkan. Aku jadi semakin bersemangat untuk belajar dan mencoba hal-hal baru."
+       "cerita": "Hari ini menjadi hari yang sangat menyenangkan bagiku. Aku berhasil mendapatkan nilai bagus setelah belajar cukup lama. Orang tuaku juga memberikan apresiasi atas usahaku. Rasanya semua kerja kerasku akhirnya terbayarkan. Aku jadi semakin bersemangat untuk belajar dan mencoba hal-hal baru.",
 
        "emosi": "bahagia"
     },
     {
-       "cerita": "Akhir-akhir ini aku merasa kehilangan seseorang yang biasanya selalu menemaniku. Sekarang semuanya terasa berbeda. Aku sering mengingat percakapan kami dan merasa rindu dengan masa-masa itu. Aku ingin bercerita kepadanya, tetapi keadaan sudah tidak sama seperti dahulu."
+       "cerita": "Akhir-akhir ini aku merasa kehilangan seseorang yang biasanya selalu menemaniku. Sekarang semuanya terasa berbeda. Aku sering mengingat percakapan kami dan merasa rindu dengan masa-masa itu. Aku ingin bercerita kepadanya, tetapi keadaan sudah tidak sama seperti dahulu.",
 
        "emosi": "sedih"
     },  
@@ -81,7 +81,7 @@ data = [
        "emosi": "sedih"
     },
     {
-       "cerita": "Belakangan ini aku merasa kehilangan semangat untuk melakukan berbagai hal yang biasanya kusukai. Bahkan ketika ada sesuatu yang menyenangkan, aku sulit merasakan kegembiraan. Aku juga sering merasa lelah, kesulitan berkonsentrasi, dan merasa hari-hariku berjalan tanpa tujuan. Keadaan ini sudah berlangsung cukup lama."
+       "cerita": "Belakangan ini aku merasa kehilangan semangat untuk melakukan berbagai hal yang biasanya kusukai. Bahkan ketika ada sesuatu yang menyenangkan, aku sulit merasakan kegembiraan. Aku juga sering merasa lelah, kesulitan berkonsentrasi, dan merasa hari-hariku berjalan tanpa tujuan. Keadaan ini sudah berlangsung cukup lama.",
 
        "emosi": "depresi"
     }
