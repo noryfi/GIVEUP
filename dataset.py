@@ -37,6 +37,21 @@ data = [
         "emosi": "bahagia"
     },
     {
+       "cerita": "Hari ini rasanya menyenangkan. Aku tidak tahu kenapa, tetapi semuanya terasa lebih ringan dari biasanya. Bahkan hal-hal kecil yang biasanya tidak kuperhatikan terasa cukup menarik. Aku berharap suasana seperti ini bisa bertahan sedikit lebih lama "
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Hari ini menjadi hari yang sangat menyenangkan bagiku. Aku berhasil mendapatkan nilai bagus setelah belajar cukup lama. Orang tuaku juga memberikan apresiasi atas usahaku. Rasanya semua kerja kerasku akhirnya terbayarkan. Aku jadi semakin bersemangat untuk belajar dan mencoba hal-hal baru."
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Akhir-akhir ini aku merasa kehilangan seseorang yang biasanya selalu menemaniku. Sekarang semuanya terasa berbeda. Aku sering mengingat percakapan kami dan merasa rindu dengan masa-masa itu. Aku ingin bercerita kepadanya, tetapi keadaan sudah tidak sama seperti dahulu."
+
+       "emosi": "sedih"
+    },  
+    {
         "cerita": """Aku dan Dimas bersahabat sejak SMP. Kami berangkat sekolah bersama, makan bakso di tempat yang sama, dan saling tahu rahasia yang tidak kami ceritakan kepada siapa pun. Aku pernah berpikir, kalau nanti kami tua, kami akan duduk di bangku panjang depan rumah dan mengeluh soal punggung.
                   Setelah kuliah, kami jarang bertemu. Dia sibuk kerja, aku sibuk dengan hidupku sendiri. Awalnya kami masih bertukar kabar. Lalu balasan pesannya makin lambat. Lalu tidak ada balasan sama sekali. Aku mengira dia hanya sibuk. Aku juga sibuk. Jadi aku tidak terlalu memikirkan.
                   Dua tahun kemudian aku mendengar kabar dari teman lain: Dimas sudah menikah, dan dia pindah ke luar kota. Aku tidak diundang. Aku tidak tahu apakah dia lupa, atau memang sengaja. Yang jelas, aku merasa ada pintu yang tertutup tanpa suara.
@@ -64,5 +79,10 @@ data = [
                   Sekarang setiap kali aku makan enak, aku ingat pesannya. Aku selalu memesan porsi yang cukup, karena dia dulu selalu khawatir aku tidak makan. Aku lulus, Yah. Tapi aku masih menyesal karena tidak sempat bilang, “Terima kasih sudah menunggu.”""",
 
        "emosi": "sedih"
+    },
+    {
+       "cerita": "Belakangan ini aku merasa kehilangan semangat untuk melakukan berbagai hal yang biasanya kusukai. Bahkan ketika ada sesuatu yang menyenangkan, aku sulit merasakan kegembiraan. Aku juga sering merasa lelah, kesulitan berkonsentrasi, dan merasa hari-hariku berjalan tanpa tujuan. Keadaan ini sudah berlangsung cukup lama."
+
+       "emosi": "depresi"
     }
 ]
