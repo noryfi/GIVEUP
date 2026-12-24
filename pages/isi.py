@@ -40,6 +40,9 @@ with tab2:
 
             elif "bahagia" in prediksi:
                 st.write("bahagia")
+
+            elif "depresi" in prediksi:
+                st.write("bro...., can we talk?")
        
 with tab3:
     st.info("ini akan menjadi projeck pribadi saya atau mungkin algonova mengadakan kompetisi seperti ini, mungkin projeck ini yang saya akan kerjakan.")
