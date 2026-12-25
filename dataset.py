@@ -253,7 +253,7 @@ data = [
        "emosi": "sedih"
     },
     {
-       "cerita": "Aku menulis pesan panjang untuk seseorang, membacanya ulang, lalu mengganti semuanya dengan "kamu baik-baik saja?"",
+       "cerita": "Aku menulis pesan panjang untuk seseorang, membacanya ulang, lalu mengganti semuanya dengan 'kamu baik-baik saja?'",
 
        "emosi": "sedih"
     },
