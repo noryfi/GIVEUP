@@ -115,7 +115,193 @@ data = [
        "cerita": "Aku bangun sebelum alarm, membuka jendela, dan menghirup udara pagi. Hari terasa cukup.",
 
        "emosi": "bahagia"
-    }, # 4
+    },
+    {
+       "cerita": "Aku menolak undangan yang melelahkan, lalu memasak mi telur untuk diriku sendiri. Malam terasa lapang.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku mengembalikan buku pinjaman tepat waktu dan menulis catatan kecil untuk pemiliknya. Langkahku ringan sepanjang jalan pulang.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku mendengar temanku bercerita tanpa memotong. Ia menghela napas dan tersenyum, lalu aku tinggal di kursi lebih lama.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku merapikan meja kerja, membuang kertas bekas, dan menaruh bunga kecil di gelas. Ruangan itu seperti ikut bernapas.",
+
+       "emosi": "bahaga"
+    },
+    {
+       "cerita": "Aku berjalan pulang memutar lewat gang pasar. Aroma bakwan, suara pedagang, dan langit jingga menemani langkahku.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku menabung receh di kaleng, lalu membeli payung untuk petugas parkir yang kehujanan. Ia mengangguk, dan aku terus berjalan",
+
+       "emosi": "bahagia"
+    },
+    { 
+       "cerita": "Aku menulis tiga kalimat jujur di buku harian, lalu memaafkan diriku yang kemarin. Malam ini aku tidak perlu membuktikan apa pun",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku mendapat promosi, tetapi harus pindah kota. Malam itu aku mentraktir teman-teman, tertawa, lalu pulang dan menatap koper kosong lama sekali",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku akhirnya punya waktu libur. Aku tidur sampai siang, lalu merasa hampa karena tidak ada yang menunggu. Sorenya aku ke warung dan memesan dua porsi, lalu ingat hanya aku yang datang",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku berhenti dari pekerjaan yang membuatku sesak. Tiga hari pertama aku bernapas lega; hari keempat aku membuka laptop berulang kali tanpa tahu apa yang kucari.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku memutuskan berhenti menghubungi seseorang yang sering membuatku ragu. Aku merasa ringan, tetapi malam-malam tertentu jempolku masih mencari namanya.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "Aku merayakan ulang tahun kecil-kecilan. Kue habis, foto banyak, rumah kembali sepi. Aku mencuci piring sambil tersenyum, lalu bertanya apakah senyum itu benar milikku.",
+
+       "emosi": "bahagia"
+    },
+    {
+       "cerita": "", # sedih 1 - 25
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+        "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+        "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
+    {
+       "cerita": "",
+
+       "emosi": "sedih"
+    },
     {
         "cerita": """Aku dan Dimas bersahabat sejak SMP. Kami berangkat sekolah bersama, makan bakso di tempat yang sama, dan saling tahu rahasia yang tidak kami ceritakan kepada siapa pun. Aku pernah berpikir, kalau nanti kami tua, kami akan duduk di bangku panjang depan rumah dan mengeluh soal punggung.
                   Setelah kuliah, kami jarang bertemu. Dia sibuk kerja, aku sibuk dengan hidupku sendiri. Awalnya kami masih bertukar kabar. Lalu balasan pesannya makin lambat. Lalu tidak ada balasan sama sekali. Aku mengira dia hanya sibuk. Aku juga sibuk. Jadi aku tidak terlalu memikirkan.
