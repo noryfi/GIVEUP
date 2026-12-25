@@ -233,7 +233,7 @@ data = [
        "emosi": "sedih"
     },
     {
-       "cerita": "Aku membuka grup keluarga, mengetik "rindu", lalu menghapusnya. Aku menutup ponsel dan menyalakan televisi tanpa suara.",
+       "cerita": "Aku membuka grup keluarga, mengetik 'rindu', lalu menghapusnya. Aku menutup ponsel dan menyalakan televisi tanpa suara.",
 
        "emosi": "sedih"
     },
