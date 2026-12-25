@@ -177,128 +177,128 @@ data = [
        "emosi": "bahagia"
     },
     {
-       "cerita": "", # sedih 1 - 25
+       "cerita": "Aku sedih karena tidak sempat bilang terima kasih kepada ayah. Sekarang aku hanya bisa mengucapkannya di depan batu nisan, dan itu tidak pernah cukup.", # sedih 1 - 25
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku sedih melihat ibu menua sendirian. Aku sibuk mengejar karier, dan setiap pulang aku sadar aku kehilangan waktu yang tidak bisa dibeli lagi.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku sedih karena sahabatku pindah jauh dan kami pelan-pelan berhenti bercerita. Tidak ada pertengkaran, hanya jarak yang tumbuh diam-diam.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku sedih saat pekerjaan yang kucintai ternyata menguras diriku. Aku dulu bahagia, sekarang aku hanya bertahan dan lupa kapan terakhir aku merasa cukup",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku sedih karena tabunganku habis untuk biaya rumah sakit. Rasa aman yang kubangun bertahun-tahun lenyap dalam satu minggu.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku sedih karena hubungan ini sudah lama tidak hangat, tetapi kami tetap tinggal karena takut sepi. Aku merindukan tawa yang dulu mudah.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku sedih karena adikku berhenti sekolah. Aku tahu impiannya, dan aku tahu aku belum mampu menolongnya.",
 
        "emosi": "sedih"
 
     },
     {
-       "cerita": "",
+       "cerita": "Aku sedih karena aku selalu menunda istirahat. Tubuhku akhirnya protes, dan aku berbaring sambil menyesali hari-hari yang kubakar.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku sedih karena aku tidak lagi mengenali diriku. Aku tersenyum di depan orang, lalu pulang dan menatap langit-langit tanpa tahu apa yang kuinginkan",
 
        "emosi": "sedih"
     },
     {
-        "cerita": "",
+        "cerita": "Aku sedih karena kebahagiaan terasa seperti pinjaman. Aku menikmatinya sebentar, lalu cemas kapan harus kukembalikan.",
 
        "emosi": "sedih"
     },
     {
-        "cerita": "",
+        "cerita": "Aku menyiapkan dua cangkir teh, lalu duduk lama sebelum menyadari satu cangkir tidak akan diminum siapa pun.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku membuka grup keluarga, mengetik "rindu", lalu menghapusnya. Aku menutup ponsel dan menyalakan televisi tanpa suara.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku merapikan kamar adikku yang sudah kosong. Debu di rak buku kusapu pelan, dan aku duduk di kasurnya sampai lampu jalan menyala.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku memasak porsi dua, lalu menyimpan separuhnya di kulkas. Besok aku menghangatkannya lagi, dan lupa memakannya.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku berjalan melewati rumah lama kami. Catnya sudah beda warna. Aku berdiri di depan pagar sampai seseorang membukanya dan bertanya aku cari siapa.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku menulis pesan panjang untuk seseorang, membacanya ulang, lalu mengganti semuanya dengan "kamu baik-baik saja?"",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku menonton rekaman ulang tahun kami. Suaraku di video itu terdengar bahagia. Aku memutar ulang tiga kali, lalu mematikan layar.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku membeli tiket pulang, lalu membatalkannya. Aku duduk di stasiun sampai kereta terakhir lewat.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku menyimpan baju ayah di lemari. Setiap kali membukanya, aku mencium bau yang makin tipis dan berpura-pura tidak mencarinya.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku tertawa paling keras di meja makan malam itu. Di perjalanan pulang, aku menangis tanpa suara di dalam taksi.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku akhirnya diterima di pekerjaan impian, tetapi harus meninggalkan kota tempat ibuku tinggal. Aku merayakannya dengan makan malam, lalu pulang dan menatap koper yang belum kubuka selama seminggu",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku memutuskan berhenti dari hubungan yang melelahkan. Aku merasa lega, tetapi aku juga duduk di lantai kamar mandi dan bertanya apakah aku hanya lari.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku berhasil menabung cukup untuk liburan yang lama kuidamkan. Aku membuka aplikasi tiket, lalu menutupnya karena tidak ada lagi orang yang ingin kua jak pergi.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku mendengar kabar bahwa mantan sahabatku menikah. Aku ikut bahagia, lalu menyadari aku tidak diundang dan tidak tahu harus merasa apa.",
 
        "emosi": "sedih"
     },
     {
-       "cerita": "",
+       "cerita": "Aku memaafkan ayah di depan keluarganya. Semua menangis dan memelukku. Malamnya aku berbaring dan bertanya apakah aku benar-benar sudah memaafkan atau hanya lelah membenci.",
 
        "emosi": "sedih"
     },
