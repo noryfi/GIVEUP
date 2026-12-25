@@ -14,6 +14,26 @@ data = [
         "emosi": "bahagia"
     },
     {
+       "cerita": "Aku tidak menyangka teman-temanku menyiapkan kejutan kecil untuk ulang tahunku. Mereka bahkan mengingat makanan kesukaanku.",
+       "emosi": "bahagia"
+   },
+   {
+       "cerita": "Setelah berlatih berkali-kali, akhirnya aku berhasil memainkan lagu yang selama ini ingin kupelajari.",
+       "emosi": "bahagia"
+   },
+   {
+       "cerita": "Tadi sore aku membantu tetangga membawa barang belanjaannya. Beliau mengucapkan terima kasih sambil tersenyum, dan entah kenapa hal itu membuat hariku terasa menyenangkan.",
+       "emosi": "bahagia"
+   },
+   {
+       "cerita": "Aku menemukan kembali buku lama yang pernah diberikan oleh seseorang. Membacanya membuatku teringat banyak hal baik dari masa lalu.",
+       "emosi": "bahagia"
+   },
+   {
+       "cerita": "Hari ini aku tidak mendapatkan nilai tertinggi, tetapi aku berhasil memahami materi yang sebelumnya selalu membuatku kesulitan. Rasanya usaha selama ini tidak sia-sia.",
+       "emosi": "bahagia"
+   },
+    {
         "cerita": """Aku dan sahabat-sahabat SMA-ku pernah berpisah dengan cara yang tidak enak. Kami bertengkar soal hal sepele menjelang kelulusan, lalu saling diam selama bertahun-tahun. Aku selalu merasa ada yang mengganjal, tapi terlalu gengsi untuk menghubungi mereka.
                   Suatu hari aku mendapat undangan reuni angkatan. Aku hampir tidak datang. Aku takut suasana akan canggung, atau lebih buruk, mereka sudah lupa padaku. Tapi aku memutuskan pergi. Aku datang paling akhir, duduk di pojok, dan pura-pura sibuk dengan ponsel.
                   Lalu salah satu dari mereka, Rani, menghampiriku. Dia bilang, “Kamu masih suka nulis, kan?” Aku kaget karena dia masih ingat. Kami mulai bicara. Lalu teman-teman lain ikut duduk. Tidak ada yang membahas pertengkaran lama itu. Mereka hanya bertanya kabar, pekerjaan, dan hal-hal kecil yang dulu pernah kami lakukan bersama.
@@ -177,6 +197,30 @@ data = [
        "emosi": "bahagia"
     },
     {
+       "cerita": "Hari ini aku tidak mendapatkan nilai tertinggi, tetapi aku berhasil memahami materi yang sebelumnya selalu membuatku kesulitan. Rasanya usaha selama ini tidak sia-sia.",
+       "emosi": "bahagia"
+   },
+   {
+       "cerita": "Aku melihat teman-temanku berkumpul tanpa mengajakku. Mungkin mereka tidak sengaja, tetapi tetap saja rasanya seperti tidak dianggap.",
+       "emosi": "sedih"
+   },
+   {
+       "cerita": "Sudah lama aku ingin menceritakan sesuatu kepada seseorang, tetapi setiap kali kesempatan datang, aku justru mengurungkan niat.",
+       "emosi": "sedih"
+   },
+   {
+       "cerita": "Rumah terasa berbeda sejak kakakku pindah. Tidak ada lagi suara musik dari kamarnya atau obrolan kecil sebelum tidur.",
+       "emosi": "sedih"
+   },
+   {
+       "cerita": "Aku menemukan pesan lama dari seseorang yang dulu sangat dekat denganku. Aku tersenyum membacanya, lalu menyadari bahwa kami sekarang hampir tidak saling mengenal.",
+       "emosi": "sedih"
+   },
+   {
+       "cerita": "Aku sudah berusaha menjelaskan apa yang kurasakan, tetapi pembicaraan itu berakhir dengan kesalahpahaman. Sekarang aku memilih diam karena tidak tahu harus berkata apa lagi.",
+       "emosi": "sedih"
+   },
+   {
        "cerita": "Aku sedih karena tidak sempat bilang terima kasih kepada ayah. Sekarang aku hanya bisa mengucapkannya di depan batu nisan, dan itu tidak pernah cukup.", # sedih 1 - 25
 
        "emosi": "sedih"
@@ -332,8 +376,48 @@ data = [
        "emosi": "sedih"
     },
     {
-       "cerita": "Belakangan ini aku merasa kehilangan semangat untuk melakukan berbagai hal yang biasanya kusukai. Bahkan ketika ada sesuatu yang menyenangkan, aku sulit merasakan kegembiraan. Aku juga sering merasa lelah, kesulitan berkonsentrasi, dan merasa hari-hariku berjalan tanpa tujuan. Keadaan ini sudah berlangsung cukup lama.",
+       "cerita": "Hari ini aku membeli alat tulis di toko dekat sekolah. Setelah itu aku langsung pulang dan menyimpan barang-barang tersebut di meja belajar.",
 
-       "emosi": "depresi"
-    }
+       "emosi": "netral"
+    },
+    {
+        "cerita": "Hari ini aku membeli alat tulis di toko dekat sekolah. Setelah itu aku langsung pulang dan menyimpan barang-barang tersebut di meja belajar.",
+        "emosi": "netral"
+    },
+    {
+          "cerita": "Aku menghabiskan waktu sore dengan menyiram tanaman, membersihkan halaman, dan menutup kembali pagar rumah.",
+          "emosi": "netral"
+    },
+    {
+          "cerita": "Guru memberikan tugas kelompok untuk minggu depan. Aku mencatat pembagian tugas dan jadwal pertemuan di buku catatan.",
+          "emosi": "netral"
+    },
+    {
+          "cerita": "Setelah makan siang, aku mencuci piring dan membantu merapikan meja makan sebelum kembali ke kamar.",
+          "emosi": "netral"
+    },
+    {
+          "cerita": "Aku membuka beberapa situs untuk mencari informasi mengenai topik yang sedang dibahas di kelas. Setelah menemukan sumber yang sesuai, aku menyimpannya.",
+          "emosi": "netral"
+    },
+    {
+       "cerita": "Belakangan ini aku sulit menemukan alasan untuk memulai kegiatan yang biasanya kulakukan. Bahkan ketika memiliki waktu luang, aku hanya membiarkannya berlalu tanpa melakukan banyak hal.",
+       "emosi": "perlu_perhatian"
+   },
+   {
+       "cerita": "Aku sering merasa pikiranku penuh meskipun tidak sedang mengerjakan sesuatu yang berat. Hal ini sudah berlangsung cukup lama dan mulai mengganggu konsentrasiku.",
+       "emosi": "perlu_perhatian"
+   },
+   {
+       "cerita": "Aku masih bisa bercanda dan berbicara dengan orang lain, tetapi ketika sendirian aku sering merasa kosong. Aku belum tahu bagaimana menjelaskan keadaan ini kepada siapa pun.",
+       "emosi": "perlu_perhatian"
+   },
+   {
+      "cerita": "Beberapa waktu terakhir aku merasa kesulitan menjaga rutinitas. Pekerjaan sederhana sering tertunda dan aku membutuhkan usaha lebih besar untuk menyelesaikannya.",
+      "emosi": "perlu_perhatian"
+   },
+   {
+      "cerita": "Aku merasa semakin jauh dari hal-hal yang dulu penting bagiku. Aku mencoba melakukan aktivitas seperti biasa, tetapi rasanya sulit untuk benar-benar menikmati atau memperhatikannya.",
+      "emosi": "perlu_perhatian"
+   }
 ]
