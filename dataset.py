@@ -109,7 +109,7 @@ data = [
     {
        "cerita": "Aku menyimpan ponsel di laci, lalu duduk bersama adikku menggambar. Ia tertawa keras saat kucingku mencuri krayon.",
 
-       "emosi": "bahaga"
+       "emosi": "bahagia"
     },
     {
        "cerita": "Aku bangun sebelum alarm, membuka jendela, dan menghirup udara pagi. Hari terasa cukup.",
@@ -134,7 +134,7 @@ data = [
     {
        "cerita": "Aku merapikan meja kerja, membuang kertas bekas, dan menaruh bunga kecil di gelas. Ruangan itu seperti ikut bernapas.",
 
-       "emosi": "bahaga"
+       "emosi": "bahagia"
     },
     {
        "cerita": "Aku berjalan pulang memutar lewat gang pasar. Aroma bakwan, suara pedagang, dan langit jingga menemani langkahku.",
