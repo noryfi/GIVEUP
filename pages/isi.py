@@ -73,7 +73,7 @@ with tab2:
        
 with tab3:
     st.info("ini akan menjadi projeck pribadi saya atau mungkin algonova mengadakan kompetisi seperti ini, mungkin projeck ini yang saya akan kerjakan.")
-    st.image("")    
+    st.image("ijin kompe.jpeg")    
 
 with st.sidebar:
     st.page_link(firs)
