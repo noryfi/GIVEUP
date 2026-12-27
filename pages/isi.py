@@ -42,7 +42,7 @@ with tab1:
 
         elif reting >= 9 and reting <= 10:
             with kol2:
-                st.write("depresi")
+                st.write("butterfly effect.jpeg")
    
    
         
