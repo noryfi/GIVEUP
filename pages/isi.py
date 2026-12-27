@@ -25,23 +25,23 @@ with tab1:
 
         if reting >= 1 and reting <= 2:
             with kol2:
-                st.image("★-emoji-★.jpeg")
+                st.image("★-emoji-★.jpeg", caption="Joyful/Gembira")
 
         elif reting >= 3 and reting <= 4:
             with kol2:
-                st.image("957718676985267477.jpeg")
+                st.image("957718676985267477.jpeg", caption="Happy/Senang")
 
         elif reting >= 5 and reting <= 6:
             with kol2:
-                st.image("download.jpeg")
+                st.image("download.jpeg", caption="Normal/Biasa")
 
         elif reting >= 7 and reting <= 8:
             with kol2:
-                st.image("585679126570216754.jpeg")
+                st.image("585679126570216754.jpeg", caption="Sad/Sedih")
 
         elif reting >= 9 and reting <= 10:
             with kol2:
-                st.image("butterfly effect.jpeg")
+                st.image("butterfly effect.jpeg", caption="Hidupmu tidak seburuk itu, kamu yakin?")
    
    
         
