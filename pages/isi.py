@@ -21,27 +21,28 @@ with tab1:
         
     st.title(f"Halo, {nama}!")
     
-    with kol1:
-         reting = st.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
+   with kol1:
+        reting = st.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
+
         if reting >= 1 and reting <= 2:
-             with kol2:
-                 st.write("Bahagia")
-                    
-         elif reting >= 3 and reting <=4:
             with kol2:
-                 st.write("senang")
-                
-         elif reting >= 5 and reting <=6:
-             with kol2:
-                  st.write("biasa saja")
-                    
-        elif reting >= 7 and reting <=8:
-             with kol2:
-                  st.write("sedih")
-                    
+                st.write("Bahagia")
+
+        elif reting >= 3 and reting <= 4:
+            with kol2:
+                st.write("senang")
+
+        elif reting >= 5 and reting <= 6:
+            with kol2:
+                st.write("biasa saja")
+
+        elif reting >= 7 and reting <= 8:
+            with kol2:
+                st.write("sedih")
+
         elif reting >= 9 and reting <= 10:
-             with kol2:
-                  st.write("depresi")
+            with kol2:
+                st.write("depresi")
    
    
         
