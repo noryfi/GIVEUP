@@ -8,7 +8,7 @@ st.sidebar.title("SelfTional")
 if "nama" in st.session_state:
         nama = st.session_state["nama"]
 
-    st.sidebar.header(f"Halo, {nama}!")
+st.sidebar.header(f"Halo, {nama}!")
 
 cerita = [item["cerita"] for item in data]
 emosi = [item["emosi"] for item in data]
