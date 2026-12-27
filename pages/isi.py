@@ -18,7 +18,8 @@ with tab1:
     
     if "nama" in st.session_state:
          nama = st.session_state["nama"]
-        st.title(f"Halo, {nama}!")
+        
+    st.title(f"Halo, {nama}!")
     
     with kol1:
          reting = st.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
