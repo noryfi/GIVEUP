@@ -38,7 +38,7 @@ with tab1:
 
         elif reting >= 7 and reting <= 8:
             with kol2:
-                st.write("sedih")
+                st.write("585679126570216754.jpeg")
 
         elif reting >= 9 and reting <= 10:
             with kol2:
