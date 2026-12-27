@@ -18,23 +18,24 @@ with tab1:
         nama = st.session_state["nama"]
         st.title(f"Halo, {nama}!")
 
-        reting = kol1.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
-        if reting >= 1 and reting <= 2:
-            kol1.write("Bahagia")
-
-        elif reting >= 3 and reting <=4:
-            kol1.write("senang")
-
-        elif reting >= 5 and reting <=6:
-            kol1.write("biasa saja")
-
-        elif reting >= 7 and reting <=8:
-            kol1.write("sedih")
-
-        elif reting >= 3 and reting <=4:
-            kol1.write("depresi")
-
+        with st.container():
+            reting = kol1.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
+            if reting >= 1 and reting <= 2:
+                kol1.write("Bahagia")
     
+            elif reting >= 3 and reting <=4:
+                kol1.write("senang")
+    
+            elif reting >= 5 and reting <=6:
+                kol1.write("biasa saja")
+    
+            elif reting >= 7 and reting <=8:
+                kol1.write("sedih")
+    
+            elif reting >= 3 and reting <=4:
+                kol1.write("depresi")
+    
+        
 
 with tab2:
     vectorizer = TfidfVectorizer()
