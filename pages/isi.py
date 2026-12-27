@@ -53,7 +53,7 @@ with tab2:
     model.fit(X, emosi)
     
     st.header("Apa Yang kamu rasakan? coba ceritakan di sini!")
-    st.info("Ai ini masih dalam tahap Belajar, jadi tidak terlalu akurat")    
+    st.info("Ai ini masih dalam tahap Belajar, jadi tidak terlalu akurat. Jadi tunggu Update ya😊")    
     with st.container():
         cerita_user = st.chat_input("ceritakan apapun")
     
@@ -73,6 +73,7 @@ with tab2:
        
 with tab3:
     st.info("ini akan menjadi projeck pribadi saya atau mungkin algonova mengadakan kompetisi seperti ini, mungkin projeck ini yang saya akan kerjakan.")
+    st.image("")    
 
 with st.sidebar:
     st.page_link(firs)
