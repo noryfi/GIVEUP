@@ -26,7 +26,7 @@ with tab1:
 
         if reting >= 1 and reting <= 2:
             with kol2:
-                st.write("Bahagia")
+                st.write("★-emoji-★.jpeg")
 
         elif reting >= 3 and reting <= 4:
             with kol2:
