@@ -9,14 +9,30 @@ st.sidebar.title("SelfTional")
 cerita = [item["cerita"] for item in data]
 emosi = [item["emosi"] for item in data]
 
-col1, col2 = st.columns([2, 1])
 
+kol1, kol2, kol3 = st.columns(2, 3, 1)
 tab1, tab2, tab3 = st.tabs(["Tracker", "Analisis", "Psyfriend's AI"])
 with tab1:
     
     if "nama" in st.session_state:
         nama = st.session_state["nama"]
         st.title(f"Halo, {nama}!")
+
+        reting = kol1.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
+        if reting >= 1 and reting <= 2:
+            kol1.write("Bahagia")
+
+        elif reting >= 3 and reting <=4:
+            kol1.write("senang")
+
+        elif reting >= 5 and reting <=6:
+            kol1.write("biasa saja")
+
+        elif reting >= 7 and reting <=8:
+            kol1.write("sedih")
+
+        elif reting >= 3 and reting <=4:
+            kol1.write("depresi")
 
     
 
