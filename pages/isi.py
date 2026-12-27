@@ -34,7 +34,7 @@ with tab1:
 
         elif reting >= 5 and reting <= 6:
             with kol2:
-                st.write("biasa saja")
+                st.write("download.jpeg")
 
         elif reting >= 7 and reting <= 8:
             with kol2:
