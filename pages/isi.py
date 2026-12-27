@@ -19,7 +19,7 @@ with tab1:
         st.title(f"Halo, {nama}!")
 
         with st.container():
-            reting = kol1.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
+            reting = st.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
             if reting >= 1 and reting <= 2:
                 kol1.write("Bahagia")
     
