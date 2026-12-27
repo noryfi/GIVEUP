@@ -41,7 +41,7 @@ with tab1:
 
         elif reting >= 9 and reting <= 10:
             with kol2:
-                st.image("butterfly effect.jpeg", caption="Hidupmu tidak seburuk itu, kamu yakin?", width= 100)
+                st.image("butterfly effect.jpeg", caption="Hidupmu tidak seburuk itu, kamu yakin?", width= 170)
    
    
         
