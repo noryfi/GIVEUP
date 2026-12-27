@@ -52,7 +52,8 @@ with tab2:
     model = MultinomialNB()
     model.fit(X, emosi)
     
-    st.title("Apa Yang kamu rasakan? coba ceritakan di sini!")
+    st.header("Apa Yang kamu rasakan? coba ceritakan di sini!")
+    st.info("Ai ini masih dalam tahap Belajar, jadi tidak terlalu akurat")    
     with st.container():
         cerita_user = st.chat_input("ceritakan apapun")
     
