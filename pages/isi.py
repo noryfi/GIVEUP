@@ -15,13 +15,13 @@ tab1, tab2, tab3 = st.tabs(["Tracker", "Analisis", "Psyfriend's AI"])
 
 with tab1:
     kol1, kol2 = st.columns([2, 1])
-    
+
     if "nama" in st.session_state:
-         nama = st.session_state["nama"]
-        
+        nama = st.session_state["nama"]
+
     st.title(f"Halo, {nama}!")
-    
-   with kol1:
+
+    with kol1:
         reting = st.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
 
         if reting >= 1 and reting <= 2:
