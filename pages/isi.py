@@ -16,22 +16,22 @@ with tab1:
     if "nama" in st.session_state:
         nama = st.session_state["nama"]
         st.title(f"Halo, {nama}!")
-   with kol1:
-         reting = st.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
-         if reting >= 1 and reting <= 2:
-               st.write("Bahagia")
+
+    reting = st.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
+    if reting >= 1 and reting <= 2:
+        st.write("Bahagia")
         
-         elif reting >= 3 and reting <=4:
-               st.write("senang")
+    elif reting >= 3 and reting <=4:
+        st.write("senang")
         
-         elif reting >= 5 and reting <=6:
-               st.write("biasa saja")
+    elif reting >= 5 and reting <=6:
+        st.write("biasa saja")
         
-         elif reting >= 7 and reting <=8:
-               st.write("sedih")
+    elif reting >= 7 and reting <=8:
+        st.write("sedih")
         
-         elif reting >= 9 and reting <= 10:
-               st.write("depresi")
+    elif reting >= 9 and reting <= 10:
+        st.write("depresi")
    
    
         
