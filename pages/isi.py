@@ -13,12 +13,7 @@ emosi = [item["emosi"] for item in data]
 kol1, kol2, kol3 = st.columns([2, 3, 1])
 tab1, tab2, tab3 = st.tabs(["Tracker", "Analisis", "Psyfriend's AI"])
 with tab1:
-   
-    if "nama" in st.session_state:
-        nama = st.session_state["nama"]
-        st.title(f"Halo, {nama}!")
-
-        with kol1:
+   with kol1:
             reting = st.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
             if reting >= 1 and reting <= 2:
                 st.write("Bahagia")
@@ -34,7 +29,10 @@ with tab1:
         
             elif reting >= 9 and reting <= 10:
                 st.write("depresi")
-    
+   
+    if "nama" in st.session_state:
+        nama = st.session_state["nama"]
+        st.title(f"Halo, {nama}!")
         
 
 with tab2:
