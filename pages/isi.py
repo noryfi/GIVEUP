@@ -30,7 +30,7 @@ with tab1:
 
         elif reting >= 3 and reting <= 4:
             with kol2:
-                st.write("senang")
+                st.write("957718676985267477.jpeg")
 
         elif reting >= 5 and reting <= 6:
             with kol2:
