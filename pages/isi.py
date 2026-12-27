@@ -5,6 +5,10 @@ from sklearn.naive_bayes import MultinomialNB
 from sklearn.feature_extraction.text import TfidfVectorizer
 
 st.sidebar.title("SelfTional")
+if "nama" in st.session_state:
+        nama = st.session_state["nama"]
+
+    st.sidebar.header(f"Halo, {nama}!")
 
 cerita = [item["cerita"] for item in data]
 emosi = [item["emosi"] for item in data]
@@ -15,11 +19,6 @@ tab1, tab2, tab3 = st.tabs(["Tracker", "Analisis", "Psyfriend's AI"])
 
 with tab1:
     kol1, kol2 = st.columns([2, 1])
-
-    if "nama" in st.session_state:
-        nama = st.session_state["nama"]
-
-    st.title(f"Halo, {nama}!")
 
     with kol1:
         reting = st.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
