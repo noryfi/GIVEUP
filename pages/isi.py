@@ -1,4 +1,5 @@
 import streamlit as st
+import time
 from dataset import data
 from streamlit_app import firs
 from sklearn.naive_bayes import MultinomialNB
@@ -25,23 +26,41 @@ with tab1:
 
         if reting >= 1 and reting <= 2:
             with kol2:
-                st.image("★-emoji-★.jpeg", caption="Joyful/Gembira")
+                    with st.spinner("tunggu sebentar", show_time=True):
+                            time.sleep(3)
+                        st.image("★-emoji-★.jpeg", caption="Joyful/Gembira")
 
         elif reting >= 3 and reting <= 4:
             with kol2:
-                st.image("957718676985267477.jpeg", caption="Happy/Senang")
+                    with st.spinner("tunggu sebentar", show_time=True):
+                            time.sleep(3)
+                        st.image("957718676985267477.jpeg", caption="Happy/Senang")
 
         elif reting >= 5 and reting <= 6:
             with kol2:
-                st.image("download.jpeg", caption="Normal/Biasa")
+                    with st.spinner("tunggu sebentar", show_time=True):
+                            time.sleep(3)
+                        st.image("download.jpeg", caption="Normal/Biasa")
 
         elif reting >= 7 and reting <= 8:
             with kol2:
-                st.image("585679126570216754.jpeg", caption="Sad/Sedih")
+                    with st.spinner("tunggu sebentar", show_time=True):
+                            time.sleep(3)
+                        st.image("585679126570216754.jpeg", caption="Sad/Sedih")
 
         elif reting >= 9 and reting <= 10:
             with kol2:
-                st.image("butterfly effect.jpeg", caption="Hidupmu tidak seburuk itu, kamu yakin?", width= 200)
+                    with st.spinner("tunggu sebentar", show_time=True):
+                            time.sleep(3)
+                        st.image("butterfly effect.jpeg", caption="Hidupmu tidak seburuk itu, kamu yakin?", width= 200)
+
+        if st.button("simpan"):
+                st.session_state["reting"] = reting
+                with st.spinner("Hmmm...", show_time=True):
+                        time.sleep(2)
+                        st.success("Berhasil Tersimpan")
+
+        
    
    
         
