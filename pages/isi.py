@@ -96,4 +96,4 @@ with tab3:
 
 with st.sidebar:
         st.page_link(firs)
-         st.page_link(riwat)
+        st.page_link(riwat)
