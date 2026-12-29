@@ -70,7 +70,7 @@ with tab1:
             }
             st.success("Berhasil Tersimpan!")
         
-   
+         st.write(st.session_state["riwayat"])  
    
         
 
