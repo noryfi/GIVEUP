@@ -13,7 +13,7 @@ def Luk():
 awal = st.Page(Luk, title="beranda", default=True)
 inti = st.Page("pages/Hallo.py", title="Hallo")
 firs = st.Page("pages/isi.py", title="Welcome")
-riwat = st.page("pages/riwayat.py", title="riwayat")
+riwat = st.Page("pages/riwayat.py", title="riwayat")
 
 pg = st.navigation([awal, inti, firs, riwat], position= "hidden")
 
