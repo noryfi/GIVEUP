@@ -2,13 +2,13 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-reting = st.session_state["reting"]
+riwayat = st.session_state["riwayat"]
 
-if reting:
+if riwayat:
 
     data = []
 
-    for tanggal, isi in reting.items():
+    for tanggal, isi in riwayat.items():
         data.append({
             "Tanggal": tanggal,
             "Rating": isi["rating"]
