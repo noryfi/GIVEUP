@@ -27,30 +27,35 @@ with tab1:
         reting = st.slider("Bagaimana Retingmu Hari ini?", 1, 10, 1)
 
         if reting >= 1 and reting <= 2:
+                tion = "bahagia"
             with kol2:
                     with st.spinner("tunggu sebentar", show_time=True):
                         time.sleep(3)
                         st.image("★-emoji-★.jpeg", caption="Joyful/Gembira")
 
         elif reting >= 3 and reting <= 4:
+            tion = "senang"
             with kol2:
                     with st.spinner("tunggu sebentar", show_time=True):
                         time.sleep(3)
                         st.image("957718676985267477.jpeg", caption="Happy/Senang")
 
         elif reting >= 5 and reting <= 6:
+            tion = "netral"
             with kol2:
                     with st.spinner("tunggu sebentar", show_time=True):
                         time.sleep(3)
                         st.image("download.jpeg", caption="Normal/Biasa")
 
         elif reting >= 7 and reting <= 8:
+            tion = "sedih"
             with kol2:
                     with st.spinner("tunggu sebentar", show_time=True):
                         time.sleep(3)
                         st.image("585679126570216754.jpeg", caption="Sad/Sedih")
 
         elif reting >= 9 and reting <= 10:
+            tion = "depresi"
             with kol2:
                     with st.spinner("tunggu sebentar", show_time=True):
                         time.sleep(3)
@@ -66,6 +71,7 @@ with tab1:
         if st.button("simpan"):
             st.session_state["riwayat"][tanggal] = {
                 "rating": reting,
+                "emosi": tion,
             }
             st.success("Berhasil Tersimpan!")
         st.write(st.session_state["riwayat"])
