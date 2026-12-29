@@ -41,5 +41,3 @@ if riwayat:
 else:
     st.info("Belum ada riwayat emosi.")
 
-with st.sidebar:
-    st.page_link(riwat)
