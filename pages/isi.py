@@ -54,6 +54,9 @@ with tab1:
                         time.sleep(3)
                         st.image("butterfly effect.jpeg", caption="Hidupmu tidak seburuk itu, kamu yakin?", width= 200)
 
+        if "reting" not in st.session_state:
+            st.session_state["reting"] = {}
+            
         if st.button("simpan"):
                 st.session_state["reting"] = reting
                 with st.spinner("Hmmm...", show_time=True):
