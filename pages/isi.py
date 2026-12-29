@@ -69,8 +69,9 @@ with tab1:
                 "emosi": emosi
             }
             st.success("Berhasil Tersimpan!")
+        st.write(st.session_state["riwayat"])
         
-         st.write(st.session_state["riwayat"])  
+          
    
         
 
