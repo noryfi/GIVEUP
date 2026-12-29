@@ -66,7 +66,6 @@ with tab1:
         if st.button("simpan"):
             st.session_state["riwayat"][tanggal] = {
                 "rating": reting,
-                "emosi": emosi
             }
             st.success("Berhasil Tersimpan!")
         st.write(st.session_state["riwayat"])
