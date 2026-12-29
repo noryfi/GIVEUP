@@ -28,10 +28,10 @@ with tab1:
 
         if reting >= 1 and reting <= 2:
                 tion = "bahagia"
-            with kol2:
-                    with st.spinner("tunggu sebentar", show_time=True):
-                        time.sleep(3)
-                        st.image("★-emoji-★.jpeg", caption="Joyful/Gembira")
+                with kol2:
+                        with st.spinner("tunggu sebentar", show_time=True):
+                                time.sleep(3)
+                                st.image("★-emoji-★.jpeg", caption="Joyful/Gembira")
 
         elif reting >= 3 and reting <= 4:
             tion = "senang"
