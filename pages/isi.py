@@ -95,5 +95,5 @@ with tab3:
     st.image("ijin kompe.jpeg")    
 
 with st.sidebar:
-        st.page_link(firs)
-        st.page_link(riwat)
+    st.page_link("pages/isi.py", label="Welcome")
+    st.page_link("pages/Riwayat.py", label="Riwayat")
