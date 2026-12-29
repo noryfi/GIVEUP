@@ -43,3 +43,7 @@ if riwayat:
 
 else:
     st.info("Belum ada riwayat emosi.")
+
+with st.sidebar:
+    st.page_link("pages/isi.py", label="Welcome")
+    st.page_link("pages/Riwayat.py", label="Riwayat")
