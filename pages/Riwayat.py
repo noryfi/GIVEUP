@@ -2,17 +2,19 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-riwayat = st.session_state["reting"]
+if "riwayat" not in st.session_state:
+    st.session_state["riwayat"] = {}
 
-if riwayat:
+riwayat = st.session_state["riwayat"]
 
-    data = []
+data = []
 
-    for tanggal, isi in riwayat.items():
-        data.append({
-            "Tanggal": tanggal,
-            "Rating": isi["rating"]
-        })
+for tanggal, isi in riwayat.items():
+    data.append({
+        "Tanggal": tanggal,
+        "Rating": isi["rating"],
+        "Emosi": isi["emosi"]
+    })
 
     df = pd.DataFrame(data)
     df["Tanggal"] = pd.to_datetime(df["Tanggal"])
