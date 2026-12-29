@@ -2,7 +2,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-riwayat = st.session_state["riwayat"]
+riwayat = st.session_state["reting"]
 
 if riwayat:
 
